@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>芽盒 YAHOOX｜AI 智能小型盆栽</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="nav">
+      <a class="brand" href="#top" aria-label="芽盒首页">
+        <span class="brand-icon">芽</span>
+        <span>YAHOOX</span>
+      </a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#concept">概念</a>
+        <a href="#ai">AI 管家</a>
+        <a href="#custom">定制</a>
+        <a href="#care">养护</a>
+      </nav>
+      <a class="nav-cta" href="#custom">开始定制</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">AI DESKTOP PLANT COMPANION</p>
+          <h1>把一座会呼吸的迷你森林，放进你的桌面宇宙。</h1>
+          <p class="lead">
+            芽盒 YAHOOX 是一款小型智能盆栽概念产品：把真实植物、情绪灯光、浇水提醒和桌面装饰融合在一起。
+            它不是一盆普通绿植，而是一个会观察环境、给出养护建议、还能陪你打工的绿色小伙伴。
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#custom">生成我的盆栽</a>
+            <button class="button secondary" type="button" id="randomizeButton">AI 随机灵感</button>
+          </div>
+          <div class="metric-row" aria-label="产品数据">
+            <div><strong>7.8cm</strong><span>桌面占地</span></div>
+            <div><strong>21天</strong><span>低频补水</span></div>
+            <div><strong>4种</strong><span>情绪光效</span></div>
+          </div>
+        </div>
+
+        <aside class="showcase" aria-label="产品展示">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="status-chip top-chip">
+            <span class="dot"></span>
+            光照充足 · 适合生长
+          </div>
+          <div class="plant-device" id="plantDevice">
+            <div class="halo"></div>
+            <div class="leaf leaf-a"></div>
+            <div class="leaf leaf-b"></div>
+            <div class="leaf leaf-c"></div>
+            <div class="leaf leaf-d"></div>
+            <div class="moss"></div>
+            <div class="pot-face">
+              <span></span>
+              <b></b>
+              <span></span>
+            </div>
+            <div class="smart-ring"></div>
+            <div class="pot-body"></div>
+            <div class="base-glow"></div>
+          </div>
+          <div class="status-card">
+            <small>AI 今日建议</small>
+            <strong id="aiAdvice">午后 2 点移动到窗边，给叶片 20 分钟柔光。</strong>
+          </div>
+        </aside>
+      </section>
+
+      <section class="concept-grid" id="concept">
+        <article class="panel large-panel">
+          <p class="eyebrow">PRODUCT STORY</p>
+          <h2>这不是卖盆栽，是设计一个“被照顾的理由”。</h2>
+          <p>
+            页面以“领养一位桌面植物伙伴”为核心叙事，强化产品设计、交互状态和情绪价值。
+            视觉上采用奶油玻璃、渐变光斑、3D 风格 CSS 插画和浮动信息卡，让小型盆栽也拥有科技产品发布会的质感。
+          </p>
+        </article>
+        <article class="panel feature-card">
+          <span>01</span>
+          <h3>微型生态舱</h3>
+          <p>陶瓷外壳、苔藓地貌、透气颗粒和植物幼苗组成桌面小生态。</p>
+        </article>
+        <article class="panel feature-card">
+          <span>02</span>
+          <h3>情绪氛围灯</h3>
+          <p>底座光环根据水分、光照和用户点击反馈切换不同状态。</p>
+        </article>
+        <article class="panel feature-card">
+          <span>03</span>
+          <h3>植物身份证</h3>
+          <p>每盆拥有名字、性格、养护暗号和成长日志，增加记忆点。</p>
+        </article>
+      </section>
+
+      <section class="ai-section" id="ai">
+        <div class="section-heading">
+          <p class="eyebrow">AI PLANT BUTLER</p>
+          <h2>像智能硬件一样照顾一株植物</h2>
+        </div>
+        <div class="dashboard">
+          <div class="sensor-card">
+            <span>土壤湿度</span>
+            <strong id="moistureValue">68%</strong>
+            <div class="bar"><i style="--value: 68%"></i></div>
+          </div>
+          <div class="sensor-card">
+            <span>环境光照</span>
+            <strong id="lightValue">82%</strong>
+            <div class="bar"><i style="--value: 82%"></i></div>
+          </div>
+          <div class="sensor-card">
+            <span>陪伴心情</span>
+            <strong id="moodValue">元气</strong>
+            <div class="bar"><i style="--value: 74%"></i></div>
+          </div>
+          <div class="phone-mock">
+            <div class="phone-top"></div>
+            <h3>芽盒 App</h3>
+            <p id="appMessage">你的“青柠小森林”今天状态很好，适合拍一张成长照片。</p>
+            <button type="button" id="adviceButton">刷新建议</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="customizer" id="custom">
+        <div class="section-heading">
+          <p class="eyebrow">LIVE CUSTOMIZER</p>
+          <h2>定制一盆你的桌面人格</h2>
+        </div>
+        <div class="custom-layout">
+          <div class="option-panel">
+            <label>
+              选择植物性格
+              <select id="personalitySelect">
+                <option value="元气打工人">元气打工人</option>
+                <option value="安静观察员">安静观察员</option>
+                <option value="夜猫陪伴者">夜猫陪伴者</option>
+                <option value="好运招财苗">好运招财苗</option>
+              </select>
+            </label>
+            <label>
+              选择盆器颜色
+              <select id="colorSelect">
+                <option value="terracotta">日落陶土</option>
+                <option value="matcha">抹茶奶绿</option>
+                <option value="blueberry">蓝莓雾紫</option>
+                <option value="charcoal">炭黑科技</option>
+              </select>
+            </label>
+            <label>
+              桌面场景
+              <select id="sceneSelect">
+                <option value="办公室键盘旁">办公室键盘旁</option>
+                <option value="卧室床头柜">卧室床头柜</option>
+                <option value="咖啡角落">咖啡角落</option>
+                <option value="宿舍书桌">宿舍书桌</option>
+              </select>
+            </label>
+          </div>
+          <div class="result-card">
+            <span>AI 生成命名</span>
+            <h3 id="plantName">青柠小森林</h3>
+            <p id="plantDescription">一盆适合办公室键盘旁的元气打工人，日落陶土盆器让桌面更温暖。</p>
+            <div class="price-line"><strong>¥129</strong><small>概念预售价 · 含身份卡</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="care-timeline" id="care">
+        <div class="section-heading">
+          <p class="eyebrow">CARE JOURNEY</p>
+          <h2>从开箱到养成，一眼看懂</h2>
+        </div>
+        <div class="timeline">
+          <article><span>DAY 01</span><h3>拆开植物身份卡</h3><p>给它起名，选择性格标签，生成第一条成长记录。</p></article>
+          <article><span>DAY 07</span><h3>第一次智能提醒</h3><p>根据水分和光照状态，提示是否需要补水或移动位置。</p></article>
+          <article><span>DAY 21</span><h3>解锁成长徽章</h3><p>连续照顾三周后，获得一张可分享的桌面绿洲海报。</p></article>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
